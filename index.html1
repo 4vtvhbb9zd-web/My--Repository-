@@ -1,0 +1,40 @@
+HTML
+import random
+
+# قائمة الأسئلة مع خياراتها والإجابة الصحيحة
+questions = [
+    {"question": "ما هي لغة البرمجة التي تستخدم غالبًا لتطوير تطبيقات الويب؟",
+     "options": ["Python", "JavaScript ✅", "C++"]},
+    {"question": "أي من التالي يُستخدم لتخزين البيانات بشكل مؤقت في البرنامج؟",
+     "options": ["Variable ✅", "Function", "Loop"]},
+    {"question": "ما هو الشرط المستخدم لتنفيذ كود معين عند تحقق شرط معين؟",
+     "options": ["Loop", "Conditional ✅", "Array"]},
+    {"question": "أي نوع من البيانات يمكن أن يكون True أو False فقط؟",
+     "options": ["Integer", "Boolean ✅", "String"]},
+    {"question": "أي من التالي يستخدم لتكرار تنفيذ كود عدة مرات؟",
+     "options": ["Loop ✅", "Function", "Class"]},
+    {"question": "ما هو الكائن الذي يحتوي على خصائص وسلوكيات في البرمجة الشيئية؟",
+     "options": ["Class", "Object ✅", "Function"]},
+    {"question": "أي من التالي يمثل قائمة من العناصر؟",
+     "options": ["Array ✅", "Variable", "Loop"]},
+    {"question": "ما هي لغة البرمجة الأكثر شيوعًا لتعلم المبتدئين؟",
+     "options": ["Python ✅", "C#", "Assembly"]},
+    {"question": "أي من التالي يُستخدم لتعريف وظيفة في بايثون؟",
+     "options": ["def ✅", "function", "func"]},
+    {"question": "ما هي الطريقة الصحيحة لإظهار نص على الشاشة في بايثون؟",
+     "options": ["echo()", "print() ✅", "display()"]},
+    # يمكنك إضافة المزيد من الأسئلة هنا...
+]
+
+# إذا كانت القائمة أقل من 50، يمكن تكرار الأسئلة مع خلطها
+all_questions = []
+while len(all_questions) < 50:
+    q = random.choice(questions)
+    all_questions.append(q)
+
+# عرض الأسئلة مع الإجابات
+for i, q in enumerate(all_questions, 1):
+    print(f"{i}. {q['question']}")
+    for opt in q['options']:
+        print(f"   - {opt}")
+    print("\n")
